@@ -55,6 +55,13 @@ JOIN section se ON se.section_identifier=g.section_identifier
 JOIN  course c ON c.course_number=se.course_number WHERE c.course_name='database'AND se.semester='fall' AND se.year=08;
 SELECT p.prerequisite_number,c.course_name FROM prerequisite p JOIN course c ON p.course_number=c.course_number
 WHERE c.course_name='database';
+INSERT INTO student VALUES('Jhonson',25,1,'MATH');
+SELECT * FROM student WHERE student_number=25;
+UPDATE  student 
+SET class=2 WHERE student_number=17; #always use proimary key while updating;
+INSERT INTO course VALUES('knowledge Engineering','CS4390',3,'CS');
+DELETE FROM student WHERE student_number=17;
+DELETE FROM gradereport WHERE student_number=17;
 
 
 

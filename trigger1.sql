@@ -1,0 +1,12 @@
+USE studentdb;
+SELECT * FROM marks;
+DELIMITER //
+CREATE TRIGGER add_mark 
+BEFORE INSERT ON marks
+FOR EACH ROW
+BEGIN
+    SET NEW.mark=NEW.mark+5;
+END //
+DELIMITER ;
+INSERT INTO marks VALUES(1,10);
+     
